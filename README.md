@@ -1,6 +1,6 @@
 # python_hardcore
 
-# . SSH Key Pair
+. SSH Key Pair
 
 # SSH is ideal if you want passwordless authentication tied directly to your machine without managing expiring tokens.
 # Generate a key pair. Open your terminal and run ssh-keygen -t ed25519 -C "your_email@example.com". Press Enter to accept the default file location.
