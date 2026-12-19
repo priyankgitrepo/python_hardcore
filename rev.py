@@ -7,7 +7,7 @@ def rev_num (x: int) -> int:
             rev = int(str(abs(x))[::-1])
         else : rev = int(str(abs(x))[::-1])*-1
         return rev    
-    except Exception as e:
+    except (ValueError,TypeError,Exception) as e:
             print("ERROR is encountered:",e)        
 
 if __name__ == "__main__":

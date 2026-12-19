@@ -1,0 +1,2 @@
+2019-07-11 13:04 open account1 with 0
+2019-07-11 13:05 deposit to account1 500
