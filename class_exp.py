@@ -38,7 +38,7 @@ class fact_calc:
             if self.num == 0 or self.num == 1:
                 return 1
              
-            result = self.factorial_formula(self.num - 1) * self.num 
+            result = self.factorial_formula_self(self.num - 1) * self.num 
             
             return result    
 
